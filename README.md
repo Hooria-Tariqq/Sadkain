@@ -71,3 +71,8 @@ streamlit run 4_app.py
 
 ## License
 This project is licensed under the [MIT License](LICENSE).
+
+## Contributors
+
+- **Hooria Tariq** ([@Hooria-Tariqq](https://github.com/Hooria-Tariqq))
+- **Sidrah Rizwan** ([@sidrahmukati](https://github.com/sidrahmukati)) — Collaborator
